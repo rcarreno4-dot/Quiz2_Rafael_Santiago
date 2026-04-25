@@ -1,0 +1,67 @@
+SQL> create user barberia identified by barberia2026;
+
+Usuario creado.
+
+
+SQL>  GRANT DBA TO barberia;
+
+Concesión terminada correctamente.
+
+
+CREATE TABLE cliente (
+    cedula        NUMBER PRIMARY KEY,
+    nombre        VARCHAR2(100) NOT NULL,
+    telefono      VARCHAR2(20),
+    metodo_pago   VARCHAR2(50)
+);
+
+CREATE TABLE servicio (
+    id_servicio      NUMBER PRIMARY KEY,
+    nombre_servicio  VARCHAR2(100) NOT NULL,
+    precio           NUMBER(10,2) NOT NULL
+);
+
+
+SQL> INSERT INTO servicio (id_servicio, nombre_servicio, precio)VALUES (1, 'Corte de cabello', 15000
+);
+
+1 fila creada.
+
+SQL> INSERT INTO servicio (id_servicio, nombre_servicio, precio)VALUES (2, 'Afeitado', 10000);
+
+1 fila creada.
+
+SQL> INSERT INTO cliente (cedula, nombre, telefono, metodo_pago)VALUES (123456789, 'Juan Perez', '30
+01234567', 'Efectivo');
+
+1 fila creada.
+
+SQL> INSERT INTO cliente (cedula, nombre, telefono, metodo_pago)VALUES (987654321, 'Carlos Gomez', N
+ULL, 'Nequi');
+
+1 fila creada.
+
+
+
+usuario barberia
+contraseña barberia2026
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
