@@ -27,10 +27,10 @@ public class VistaCliente extends JFrame {
         txtTelefono = new JTextField(); txtTelefono.setBounds(100, 80, 150, 20); add(txtTelefono);
         txtMetodoPago = new JTextField(); txtMetodoPago.setBounds(100, 110, 150, 20); add(txtMetodoPago);
 
-        add(new JLabel("Cédula:")).setBounds(20,20,80,20);
-        add(new JLabel("Nombre:")).setBounds(20,50,80,20);
-        add(new JLabel("Teléfono:")).setBounds(20,80,80,20);
-        add(new JLabel("Pago:")).setBounds(20,110,80,20);
+        add(new JLabel("Cédula2:")).setBounds(20,20,80,20);
+        add(new JLabel("Nombre2:")).setBounds(20,50,80,20);
+        add(new JLabel("Teléfono2:")).setBounds(20,80,80,20);
+        add(new JLabel("Pago2:")).setBounds(20,110,80,20);
 
         // Botones
         JButton btnAgregar = new JButton("Agregar");
